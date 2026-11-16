@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clickwise Publishing">
+  <title>Clickwise Publishing</title>
+  <!-- Open book + check mark. Uses currentColor so it works on cream or green. -->
+  <path fill="currentColor" d="M5 15c9.5-6 17.5-6 27-1.2V53c-9.5-3.6-17.5-3.6-27 1.2V15z"/>
+  <path fill="currentColor" d="M59 15c-9.5-6-17.5-6-27-1.2V53c9.5-3.6 17.5-3.6 27 1.2V15z"/>
+  <!-- Inner pages, slightly inset, so the spine reads clearly at small sizes -->
+  <path fill="#F6F1E8" d="M8.2 18.2c8-4.8 15.2-4.8 23.3-.8V50.2c-8.2-2.8-15.3-2.8-23.3.8V18.2z"/>
+  <path fill="#F6F1E8" d="M55.8 18.2c-8-4.8-15.2-4.8-23.3-.8V50.2c8.2-2.8 15.3-2.8 23.3.8V18.2z"/>
+  <path stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M32 18v32.4"/>
+  <!-- Gold check on the right page -->
+  <path fill="none" stroke="#A68456" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M37.5 34.5 43.2 41 54 26.5"/>
+</svg>

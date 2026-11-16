@@ -1,0 +1,4 @@
+Inter and Fraunces are licensed under the SIL Open Font License 1.1.
+https://scripts.sil.org/OFL
+Inter: https://github.com/rsms/inter
+Fraunces: https://github.com/undercasetype/Fraunces

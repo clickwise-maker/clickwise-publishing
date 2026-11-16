@@ -1,0 +1,73 @@
+{
+  "publisher": "Clickwise Publishing",
+  "author": "Hariom Chetiwar",
+  "defaultLanguage": "en",
+  "languagesNote": "Available in English; more languages coming soon.",
+  "statusNote": "No live store URLs yet. Show a Coming soon label instead of a buy link.",
+  "books": [
+    {
+      "id": "adhd-planner-for-adults",
+      "title": "ADHD Planner for Adults",
+      "subtitle": "A Simple Daily System for Focus, Follow-Through, and Calm",
+      "blurb": "An undated daily planner that helps you pick one priority, shrink tasks into tiny steps, and close each day without guilt.",
+      "formats": [
+        "Paperback",
+        "eBook"
+      ],
+      "status": "coming_soon",
+      "languages": [
+        "en"
+      ],
+      "cover": "books/adhd-planner-for-adults.webp",
+      "coverJpg": "books/adhd-planner-for-adults.jpg"
+    },
+    {
+      "id": "short-term-rental-income-expense-hours-log-book",
+      "title": "Short-Term Rental Income, Expense & Hours Log Book",
+      "subtitle": "for Airbnb & VRBO Hosts: Booking Payouts, Platform Fees, Lodging Tax, Hours & Mileage Tracker",
+      "blurb": "A year-long record book for Airbnb and VRBO hosts to log payouts, expenses, lodging tax, hours and mileage.",
+      "formats": [
+        "Paperback",
+        "eBook"
+      ],
+      "status": "coming_soon",
+      "languages": [
+        "en"
+      ],
+      "cover": "books/short-term-rental-income-expense-hours-log-book.webp",
+      "coverJpg": "books/short-term-rental-income-expense-hours-log-book.jpg"
+    },
+    {
+      "id": "small-landlord-maintenance-repair-logbook",
+      "title": "Small Landlord Maintenance & Repair Logbook",
+      "subtitle": "Tenant Requests, Work Orders, Contractor Follow-Ups & Property Expense Tracker for 1–10 Rental Units",
+      "blurb": "A paper trail for tenant requests, work orders, contractor follow-ups and repair costs across 1–10 rental units.",
+      "formats": [
+        "Paperback",
+        "eBook"
+      ],
+      "status": "coming_soon",
+      "languages": [
+        "en"
+      ],
+      "cover": "books/small-landlord-maintenance-repair-logbook.webp",
+      "coverJpg": "books/small-landlord-maintenance-repair-logbook.jpg"
+    },
+    {
+      "id": "iep-goal-tracker",
+      "title": "IEP Goal Tracker",
+      "subtitle": "Special Education Teacher Data Collection & Progress Monitoring Workbook",
+      "blurb": "A data-collection workbook for special education teachers to track IEP goals, service minutes and quarterly progress.",
+      "formats": [
+        "Paperback",
+        "eBook"
+      ],
+      "status": "coming_soon",
+      "languages": [
+        "en"
+      ],
+      "cover": "books/iep-goal-tracker.webp",
+      "coverJpg": "books/iep-goal-tracker.jpg"
+    }
+  ]
+}
