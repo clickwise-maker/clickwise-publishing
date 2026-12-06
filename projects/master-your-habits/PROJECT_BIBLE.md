@@ -287,3 +287,26 @@ For every chapter:
 - [ ] Prepare audiobook narration manuscript
 - [ ] Produce and quality-check audiobook audio
 - [ ] Prepare publishing metadata and editions
+
+
+---
+
+## Latest Working Session Update (6 December 2026)
+
+The author has developed an expanded working sequence during audiobook discussions. A practical chapter on identifying repeated behaviours has been added before "Understand Your Own Life". This is a working structural expansion; reconcile the complete table of contents and final total with the author before publication. Do not silently force the older 34-topic numbering onto the new working sequence.
+
+### Current working narration sequence
+
+- **Opening Introduction:** "You Have Already Won Half The Battle".
+- **Topic 2:** "You Don't Have To Fight Every Habit" — narration draft exists; awaiting final approval.
+- **Topic 3:** "Understanding What Habits Really Are" — working draft exists; revised concept discussed but final wording/save still needs author approval.
+- **Topic 4:** "Why We Keep Repeating The Same Things" — discussed as a short explanation of how repeated behaviours become familiar; physical and mental behaviour categories were introduced.
+- **Topic 5:** Physical and Mental Habits — a practical bridge chapter was discussed to distinguish physical actions, mental/entertainment activities, and thought/imagination patterns. Working title and final manuscript file still need confirmation.
+- **Topic 6:** "Understand Your Own Life" — narration draft prepared from the author's explanation of society, personal circumstances, financial condition, responsibilities, goals, ambitions, personal desires, and life direction. Draft is in conversation; not yet saved as a separate chapter file.
+- **Topic 7:** "Identify The Habits You Want To Change" — narration draft saved at `TOPIC_07_IDENTIFY_THE_HABITS_YOU_WANT_TO_CHANGE.md`. It uses three practical observation categories: physical habits, mental/entertainment-based habits, and imaginative/thought-based patterns. It asks readers to examine whether a behaviour is genuinely their preference or was adopted from friends, family, creators, actors, or other people. This is a draft, not yet explicitly approved.
+- **Topic 8 (next to develop):** "Is Your Bad Habit Actually An Opportunity?" — return to the existing core idea: a behaviour the reader dislikes may contain an underlying interest, strength, curiosity, passion, or energy that could be redirected. Do not write this chapter until the author explains their intended examples and approach.
+- **Topic 9 (working sequence):** "Your Environment Can Shape Your Habits".
+
+### Workflow rule for new chats
+
+Always read this Project Bible before continuing the manuscript. Keep the working topic numbers above as the latest author-directed sequence, even where they differ from the older recovered 34-topic outline. After each topic is discussed, save its narration draft in the project folder, then update this progress section with its status and the next topic. Never claim a draft is approved unless the author explicitly approves it.
