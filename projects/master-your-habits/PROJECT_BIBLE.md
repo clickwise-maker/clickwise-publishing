@@ -315,3 +315,44 @@ Always read this Project Bible before continuing the manuscript. Keep the workin
 ### Topic 8 editorial decision (6 December 2026)
 
 The author explicitly checked whether "Is Your Bad Habit Actually An Opportunity?" repeats material already covered. Decision: do not create a standalone narration chapter for it for now. The positive-opportunity/energy-redirection idea should be woven into relevant later chapters where it naturally fits, without repeating the earlier exercises for noticing, listing, categorising, or identifying habits. The next topic to develop is Topic 9, "Your Environment Can Shape Your Habits".
+
+
+---
+
+## Editorial Reset — Problem-First Book Structure (6 December 2026)
+
+The author clarified the central editorial distinction: the book must first identify the real habits, repeated behaviours, and mental patterns that readers dislike, struggle with, or want to change. The current manuscript has often jumped directly to proposed solutions and mistakenly treated those solution headings as the actual problem list.
+
+### Binding editorial decision
+
+- **Problem first; solution second.** A chapter/topic should begin with a recognisable problem readers actually experience or want to change. Only after the problem list is researched and approved should its explanation and solution be developed.
+- The book's central method remains **Notice → Understand → Redirect**. “Shape Your Habits” is the solution framework, not itself a replacement for the researched list of problems.
+- The opening/foundation material already drafted (understanding habits, observing one's routine, identifying patterns, understanding personal circumstances, environment, and redirecting energy) can be retained as the method/foundation section. It must not be mistaken for the book's complete list of real-life habit problems.
+- The recovered 34-topic outline below is a **legacy working outline containing a mixture of problem headings, broad life challenges, and solution-oriented subtitles**. It is not yet a verified final list of actual habits readers want to change.
+- Preserve all earlier drafts and research notes. Do not delete, overwrite, or silently renumber them. Reclassify them only after the author reviews the new problem-first research.
+- Do not invent a new problem just to fill a chapter count. Each candidate needs a clear reader-facing problem/question and a credible reason to include it.
+- Distinguish repeated behaviours/habits from emotions, fears, life circumstances, and clinical conditions. Some may be valid book topics, but they should not automatically be labelled “bad habits.”
+- Do not moralise normal behaviours. A behaviour belongs in the book when it is unwanted, excessive, compulsive, harmful, or interfering with the reader's goals or daily life.
+
+### Preliminary research register
+
+A separate file, `PROBLEM_RESEARCH_REGISTER.md`, records the preliminary evidence, candidate problem areas, gaps against the legacy outline, and items requiring further validation. It is a research shortlist, **not an approved table of contents**.
+
+### New workflow
+
+1. Research what people report as unwanted habits or recurring behaviours.
+2. Group duplicates and related behaviours without hiding distinct problems.
+3. Compare the evidence with the legacy 34-topic outline and the author's earlier research.
+4. Present the candidate problem questions to the author for approval.
+5. Only then map existing solution material to the approved problems and write missing solutions.
+6. Update the final contents and numbering after the author approves the structure.
+
+### Status
+
+- [x] Author clarified that existing “Shape Your Habits” content is the solution framework, not the full problem list.
+- [x] Problem-first editorial rule recorded.
+- [x] Preliminary external research gathered and saved separately.
+- [ ] Verify the original detailed research/PDF from 26 November if it can be recovered.
+- [ ] Review and approve the real-life problem/question list.
+- [ ] Map existing solution drafts to approved problem topics.
+- [ ] Identify and write solutions for genuine gaps only.
