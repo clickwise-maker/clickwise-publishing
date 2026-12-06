@@ -1,7 +1,7 @@
-# MASTER YOUR HABITS
-## Change Your Environment. Redirect Your Energy. Transform Your Life.
+# MASTER YOUR HABITS, MASTER YOUR MIND
+## Understand Your Mind. Redirect Your Energy. Transform Your Life.
 
-> **Status:** Recovered base draft — structure and short chapter solutions preserved. This is not yet the expanded final manuscript.
+> **Status:** Active audiobook manuscript development. The Introduction is approved; Topic 2 has an audiobook narration draft; Topic 3 is a working draft. This is not yet the complete final manuscript.
 > **Recovery source:** User-provided reconstruction of the material discussed on 26 November 2026.
 > **Editorial rule:** Preserve the 34-topic structure and central redirect method. Do not remove, merge, rename, or add topics without the author's approval.
 
@@ -267,6 +267,13 @@ For every chapter:
 - Keep the language simple, natural, practical, and suitable for both reading and spoken narration.
 - Preserve all 34 chapter topics. Any structural change requires the author's approval.
 - The final PDF and audiobook should be developed from the same approved expanded manuscript, with formatting and narration adjustments as needed.
+
+## Current Manuscript Progress (6 December 2026)
+
+- **Introduction — You Have Already Won Half The Battle:** drafted and approved by the author in conversation. It is the opening introduction, not a separate numbered chapter in the current narration sequence.
+- **Topic 2 — You Don't Have To Fight Every Habit:** audiobook narration draft saved at `TOPIC_02_YOU_DONT_HAVE_TO_FIGHT_EVERY_HABIT.md`. It covers the three-day notebook observation exercise, rating attraction to a behaviour, separating personal judgement from others' opinions, and examining possible opportunities. Awaiting the author's final approval.
+- **Topic 3 — Understanding What Habits Really Are:** working draft saved at `TOPIC_03_UNDERSTANDING_HABITS_WORKING_DRAFT.md`. The concept is to introduce common behaviour patterns and have readers mark which apply to them. Not yet a complete chapter.
+- **Counting rule:** the book retains its approved 34-topic structure. The Introduction is the opening audio section; it should not be counted as a completed expanded topic. As of this update, Topic 2 has a full narration draft and Topic 3 has only a working draft. Do not mark all three as completed chapters.
 
 ## Project Status
 
