@@ -304,9 +304,14 @@ The author has developed an expanded working sequence during audiobook discussio
 - **Topic 5:** Physical and Mental Habits — a practical bridge chapter was discussed to distinguish physical actions, mental/entertainment activities, and thought/imagination patterns. Working title and final manuscript file still need confirmation.
 - **Topic 6:** "Understand Your Own Life" — narration draft prepared from the author's explanation of society, personal circumstances, financial condition, responsibilities, goals, ambitions, personal desires, and life direction. Draft is in conversation; not yet saved as a separate chapter file.
 - **Topic 7:** "Identify The Habits You Want To Change" — narration draft saved at `TOPIC_07_IDENTIFY_THE_HABITS_YOU_WANT_TO_CHANGE.md`. It uses three practical observation categories: physical habits, mental/entertainment-based habits, and imaginative/thought-based patterns. It asks readers to examine whether a behaviour is genuinely their preference or was adopted from friends, family, creators, actors, or other people. This is a draft, not yet explicitly approved.
-- **Topic 8 (next to develop):** "Is Your Bad Habit Actually An Opportunity?" — return to the existing core idea: a behaviour the reader dislikes may contain an underlying interest, strength, curiosity, passion, or energy that could be redirected. Do not write this chapter until the author explains their intended examples and approach.
-- **Topic 9 (working sequence):** "Your Environment Can Shape Your Habits".
+- **Topic 8 — "Is Your Bad Habit Actually An Opportunity?":** The author reviewed the overlap and decided not to develop this as a separate chapter at this stage. Its core idea (looking for useful interests, strengths, curiosity, passion, or energy behind a behaviour and redirecting it) is already part of the book's central method and will be integrated into relevant later chapters. Avoid repeating the identification/analysis material from Topics 2–7. Keep the original outline entry in the historical 34-topic list unless the author explicitly approves a formal renumbering.
+- **Topic 9 (next to develop):** "Your Environment Can Shape Your Habits".
 
 ### Workflow rule for new chats
 
 Always read this Project Bible before continuing the manuscript. Keep the working topic numbers above as the latest author-directed sequence, even where they differ from the older recovered 34-topic outline. After each topic is discussed, save its narration draft in the project folder, then update this progress section with its status and the next topic. Never claim a draft is approved unless the author explicitly approves it.
+
+
+### Topic 8 editorial decision (6 December 2026)
+
+The author explicitly checked whether "Is Your Bad Habit Actually An Opportunity?" repeats material already covered. Decision: do not create a standalone narration chapter for it for now. The positive-opportunity/energy-redirection idea should be woven into relevant later chapters where it naturally fits, without repeating the earlier exercises for noticing, listing, categorising, or identifying habits. The next topic to develop is Topic 9, "Your Environment Can Shape Your Habits".
