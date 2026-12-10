@@ -34,6 +34,8 @@ Do not use these terms interchangeably.
 8. Cover online connection realistically: it can help, but passive scrolling or superficial contact may not meet a person's needs.
 9. Avoid making unsupported medical claims. Cite reliable evidence for health-related statements.
 10. Treat the outline in TOPIC_RESEARCH_MAP.md as a research inventory, not an approved final table of contents. Final chapter selection, title, subtitle, and structure require the author's approval.
+11. Preserve the author's own ideas and examples. Keep personal observations distinct from verified research and universal claims.
+12. Develop topics collaboratively, one focused subtopic at a time. Do not mark a topic complete or move to the next topic without the author's explicit approval.
 
 ## Intended reader groups
 
@@ -73,11 +75,19 @@ Initial research references are recorded in TOPIC_RESEARCH_MAP.md. Key starting 
 7. Fact-check, sensitivity-review, and edit the complete manuscript.
 8. Prepare final ebook/PDF and audiobook scripts only after the manuscript is approved.
 
+## Author-led development status
+
+- **Topic 1 — “What Is Loneliness?”: IN PROGRESS.**
+- The author's developing ideas, examples, life-stage observations, and a reusable writing/discussion prompt are recorded in [AUTHOR_INSIGHTS_TOPIC_01.md](AUTHOR_INSIGHTS_TOPIC_01.md).
+- Topic 1 must remain open until the author explicitly confirms it is complete.
+- Do not move to Topic 2 automatically.
+
 ## Project status
 
 - [x] Separate project folder established in publishing repository.
 - [x] Working project bible created.
 - [x] Preliminary research-based topic inventory created.
+- [x] Author-led Topic 1 notes and continuation prompt recorded.
 - [ ] Author approves the target audience and topic coverage.
 - [ ] Author approves final title, subtitle, and contents.
 - [ ] Original framework and practical solution model developed.
