@@ -1,180 +1,330 @@
-# Book Launch & Discovery Platform Directory
+# Clickwise Publishing — Worldwide Book Launch & Marketing Directory
 
-**Owner / publisher:** Clickwise Publishing — Hariom Chetiwar  
-**Purpose:** A practical, free-first directory for launching and marketing Clickwise books internationally.
+**Publisher:** Clickwise Publishing — Hariom Chetiwar  
+**Working rule:** Free-first, worldwide reach, no paid packages without checking value and terms.
 
-> Important distinction: the supplied Peerlist/Uneed/Fazier/etc. list is primarily for software products, SaaS, developer tools and startup projects. It is preserved below as a secondary visibility list, not presented as a book-publishing directory. Most of those sites will not accept a book as a normal product launch. Check current rules, fees, eligibility and submission queues before spending time.
+## 0. Which Clickwise books are ready?
 
-## 1. Book publishing and distribution
+| Book / product | Current status | Launch treatment |
+|---|---|---|
+| Unshakable Confidence | Published / available | Promote now; build author and reader discovery. |
+| YUVA ASAN | Published / available | Promote as a separate title with its own audience and metadata. |
+| IEP Goal Tracker | Published / available | Promote to educators, parents and special-education communities where allowed. |
+| ADHD Daily Planner | Previously prepared; confirm current edition/cover and retailer availability before promotion | Promote only after the live listing and final cover/interior are confirmed. |
+| Clear Ledger and other planners | Verify current publication/availability first | Promote only after each live listing is confirmed. |
+| THE LONELINESS SOLUTION | In writing; Topic 1 is still in progress | **Do not launch or submit as a finished book yet.** Build an audience with relevant essays only if desired; announce the book when ready. |
+| MASTER YOUR HABITS and other works in progress | In development | Hold launch submissions until final files, metadata and sales pages are ready. |
 
-These services help make books available for sale or distribution; they are not all free and acceptance/territory terms differ.
+**Important:** A planner, workbook, tracker or low-content book may not qualify for every review program or editorial promotion. Check each service's content rules. Never submit an unfinished manuscript as a finished book.
 
-| Platform | Website | Main use | Notes |
+## 1. Highest-priority worldwide author profiles and book discovery
+
+These are the first places to establish a lasting author/book presence. They are generally more useful to an author than startup launch directories.
+
+| Priority | Platform | Official website | What it does | Cost / eligibility notes |
+|---|---|---|---|---|
+| A1 | Goodreads Author Program | https://www.goodreads.com/author/program | Claim Hariom's author profile, connect books, interact with readers | Free author program; book must be in Goodreads database. |
+| A1 | BookBub Partners | https://www.bookbub.com/partners | Free author profile and ebook listing; followers can discover books | Free profile. New Release Alerts have eligibility requirements and are free for qualifying authors/books. |
+| A1 | Amazon Author Central | https://author.amazon.com/ | Author page, bio, photo and Amazon book editions | Free; availability/features vary by marketplace. |
+| A1 | AllAuthor | https://allauthor.com/join-as-an-author/ | Author directory, profile and book discovery | Basic author account is free and limited; paid upgrades optional. |
+| A1 | LibraryThing | https://www.librarything.com/ | Book cataloguing and reader discovery | Free community presence; Early Reviewers is a separate program. |
+| A2 | The StoryGraph | https://thestorygraph.com/ | Reader discovery, reading preferences and book records | Check current author/publisher claim and metadata options. |
+| A2 | Hardcover | https://hardcover.app/ | Reader community and book discovery | Check current book data and author profile options. |
+| A2 | BookBrowse | https://www.bookbrowse.com/ | Reader discovery, reviews and book-club content | Editorial/curated; not an automatic free listing. |
+| A2 | BookLife (Publishers Weekly) | https://booklife.com/ | Indie author resources, reviews and book discovery | Review options and costs carefully; no guaranteed review unless explicitly stated. |
+| A2 | IndieReader | https://indiereader.com/ | Indie book reviews and discovery | Review and promotional services may be paid; check terms. |
+| A2 | Readers' Favorite | https://readersfavorite.com/ | Book reviews, awards and discovery | Check review/award rules and optional paid services. |
+| A2 | OnlineBookClub | https://onlinebookclub.org/ | Reader community and review opportunities | Review policies, eligibility and any author fees must be checked. |
+| A2 | BookSprout | https://booksprout.co/ | ARC/reviewer campaigns and book discovery | Free/paid plan terms can change; no guaranteed positive reviews. |
+| A2 | Reedsy Discovery | https://reedsy.com/discovery | Indie book discovery and reviewer access | Check current fees and review availability before submitting. |
+| A3 | Shepherd | https://shepherd.com/ | Curated recommendations from authors and experts | Editorial/curated; submit only if the book fits the format. |
+| A3 | BookAuthority | https://bookauthority.org/ | Curated book lists and discovery | Inclusion is curated; no guaranteed listing. |
+| A3 | Library Journal | https://www.libraryjournal.com/ | Library-market reviews and professional readership | Editorial review channel; check publisher submission requirements. |
+| A3 | Kirkus Reviews | https://www.kirkusreviews.com/ | Professional book reviews and discovery | Paid review option exists; expensive relative to a free-first plan. |
+| A3 | Foreword Reviews | https://www.forewordreviews.com/ | Reviews with an indie-book and bookseller/library audience | Check review eligibility, deadlines and fees. |
+| A3 | Booklist | https://www.booklistonline.com/ | Library and bookseller review audience | Editorial submission rules apply; not a guaranteed listing. |
+
+Official policy references: Goodreads says its author program is free and open to authors worldwide (https://www.goodreads.com/author/program). BookBub offers free author profiles and free tools (https://www.bookbub.com/partners/free_tools); New Release Alerts have additional eligibility rules (https://support.bookbub.com/articles/what-are-new-release-alerts/).
+
+## 2. Worldwide book retailers and distribution
+
+These services make a title available for purchase or library distribution. They are **distribution channels, not promotional directories**. Avoid accidental duplicate distribution: if an aggregator already sends to a retailer, do not separately upload the same ebook there unless the distributor's rules allow it.
+
+| Platform | Official website | Reach / use | Notes |
 |---|---|---|---|
-| Amazon Kindle Direct Publishing (KDP) | https://kdp.amazon.com/ | Kindle eBooks and print-on-demand paperbacks | Existing core channel. |
-| Draft2Digital | https://www.draft2digital.com/ | Distribute eBooks to multiple retailers/libraries | Review current distribution terms and retailer availability. |
-| Kobo Writing Life | https://www.kobo.com/writinglife | Publish eBooks on Kobo | Direct retailer channel. |
-| Apple Books for Authors | https://authors.apple.com/ | Publish eBooks on Apple Books | Direct Apple channel; account and tax setup required. |
-| IngramSpark | https://www.ingramspark.com/ | Print and global book distribution | Review setup/print costs and wholesale terms. |
-| PublishDrive | https://publishdrive.com/ | Multi-store eBook/audiobook distribution | Check current subscription/royalty pricing. |
-| StreetLib | https://www.streetlib.com/ | eBook and audiobook distribution | Check territory, pricing and retailer coverage. |
-| Lulu | https://www.lulu.com/ | Print-on-demand and book sales | Useful for print options; compare print/shipping costs. |
-| Google Play Books Partner Center | https://play.google.com/books/publish/ | eBook distribution | **Excluded from our active plan** unless Hariom explicitly asks to reconsider. |
+| Amazon Kindle Direct Publishing | https://kdp.amazon.com/ | Kindle ebooks, paperbacks and hardcovers on Amazon marketplaces | Existing primary channel. KDP Select ebook exclusivity is optional but must be considered before wide distribution. |
+| Apple Books for Authors | https://authors.apple.com/ | Apple Books ebook store | Direct publishing; account, banking and tax setup required. |
+| Kobo Writing Life | https://www.kobo.com/writinglife | Kobo stores, Kobo Plus and library-related reach | Strong international ebook option. |
+| Barnes & Noble Press | https://press.barnesandnoble.com/ | US NOOK ebooks and print books | Primarily US-facing. |
+| Draft2Digital | https://www.draft2digital.com/ | Aggregated ebook distribution to multiple retailers and library services | Check current fees, retailer list and account terms. |
+| IngramSpark | https://www.ingramspark.com/ | Print-on-demand wholesale access to bookstores and libraries | Review print cost, discount, returns and setup terms. |
+| PublishDrive | https://publishdrive.com/ | Multi-store ebook/audiobook distribution | Compare subscription and royalty terms. |
+| StreetLib | https://www.streetlib.com/ | International ebook distribution | Check current stores, formats and payment terms. |
+| Lulu | https://www.lulu.com/ | Print-on-demand and direct book sales | Compare printing, shipping and distribution costs. |
+| Bookvault | https://bookvault.app/ | Print-on-demand fulfilment and distribution | Check country coverage, integration and unit economics. |
+| Blurb | https://www.blurb.com/ | Print books, photo books and direct sales | Better for visual/photo-rich books than ordinary text-first ebooks. |
+| Smashwords | https://www.smashwords.com/ | Ebook retail/discovery; now part of Draft2Digital ecosystem | Check current account and distribution path before opening a duplicate route. |
+| Everand for Publishers | https://www.everand.com/publishers | Subscription reading distribution | Usually reached through approved publisher/distributor routes; check intake. |
+| OverDrive | https://www.overdrive.com/ | Public library and institutional ebook/audiobook lending | Often accessed through distributors/aggregators. |
+| Bibliotheca | https://www.bibliotheca.com/ | Library ebook and audiobook ecosystem | Check publisher/distributor access. |
+| BorrowBox | https://www.borrowbox.com/ | Library ebook/audiobook lending, especially markets such as UK/Australia | Usually distributor/library supply route. |
+| Gardners | https://www.gardners.com/ | UK book wholesale and bookseller supply | More relevant to print distribution; check trade access. |
+| Tolino Media | https://www.tolino-media.de/ | German-language ebook market | Regional focus; review language and account requirements. |
+| Vivlio | https://www.vivlio.com/ | French/European ebook retail ecosystem | Check publisher/distributor onboarding. |
+| Bookshop.org | https://bookshop.org/ | Independent bookstore online sales ecosystem | Availability and publisher access vary; check current terms. |
 
-## 2. Author profiles, reader discovery and book promotion
+**Distribution caution:** Keep Google Play Books excluded from our active plan, unless Hariom explicitly asks to reconsider it.
 
-| Platform | Website | Main use | Cost / caution |
+## 3. Advance reader copies (ARC), early reviews and book launch reviewers
+
+ARC = advance reader copy. These services help put a legitimate early copy in front of readers who may choose to review it. They do not sell guaranteed positive reviews. Never require a positive review, and follow retailer review rules.
+
+| Platform | Website | Best use | Cost / notes |
 |---|---|---|---|
-| Goodreads | https://www.goodreads.com/ | Author profile, book pages, reader discovery | Profile and book data; follow review/giveaway rules. |
-| Amazon Author Central | https://author.amazon.com/ | Author page and book catalogue | Free where available. |
-| BookBub Partners | https://partners.bookbub.com/ | Author profile, book discovery and promotional campaigns | Profile tools may be free; featured deals/promotions are selective and may be paid. |
-| The StoryGraph | https://thestorygraph.com/ | Reader discovery, reading community and book metadata | Not a guaranteed author-promotion channel; check author/publisher options. |
-| LibraryThing | https://www.librarything.com/ | Book cataloguing and reader community | Community discovery; check current author-program options. |
-| Hardcover | https://hardcover.app/ | Reader community and book discovery | Check current author/book submission options. |
-| Shepherd | https://shepherd.com/ | Curated book recommendations and author features | Editorial/curated; pitch only when relevant. |
-| Reedsy Discovery | https://reedsy.com/discovery | New-book discovery and reviews | Review current submission fees and reviewer policies. |
-| NetGalley | https://www.netgalley.com/ | Advance reader copies for reviewers, librarians and booksellers | Generally a paid/promotional service; not a free-first default. |
-| BookSirens | https://booksirens.com/ | Advance reader copies and early reviews | Paid per-campaign/service terms may apply; no guaranteed positive reviews. |
-| Booksprout | https://booksprout.co/ | Advance reader copies and review team management | Check current plans and review-policy requirements. |
-| BookFunnel | https://bookfunnel.com/ | Deliver reader copies, lead magnets and bonus content | Usually a paid author tool; useful after building an audience. |
-| StoryOrigin | https://storyoriginapp.com/ | Reader magnets, newsletter swaps and group promos | Check current free/paid plan limits. |
-| BookRaid | https://bookraid.com/ | Book promotion and deal discovery | Check eligibility, genre fit and current fees. |
-| Fussy Librarian | https://www.thefussylibrarian.com/ | Genre-targeted book promotion newsletter | Paid placements; check audience/genre fit. |
-| Written Word Media | https://www.writtenwordmedia.com/ | Promotional newsletters and author marketing | Paid campaigns; compare expected reach and cost. |
-| BooksGoSocial | https://booksgosocial.com/ | Book discovery and promotional services | Check current service pricing and terms carefully. |
+| LibraryThing Early Reviewers | https://www.librarything.com/ner/howitworksofferer | New and forthcoming books; readers request copies | LibraryThing states the author/publisher program is free. You supply copies. Check country-by-country shipping eligibility and content rules. |
+| BookSirens | https://booksirens.com/ | Genre-matched ARC readers and reviewers | Paid campaign model; acceptance is not guaranteed. |
+| Booksprout | https://booksprout.co/ | ARC team and review campaign management | Free/paid plan limits vary. |
+| NetGalley | https://www.netgalley.com/ | Professional reviewers, librarians, booksellers, educators and media | Usually expensive directly; look for legitimate co-op options. |
+| Hidden Gems | https://www.hiddengemsbooks.com/ | ARC reader campaigns | Paid; check genre fit and current booking terms. |
+| Voracious Readers Only | https://voraciousreadersonly.com/ | Reader discovery and review outreach | Genre eligibility and pricing vary. |
+| BookFunnel | https://bookfunnel.com/ | Secure ebook/ARC delivery to readers you recruit | Primarily a delivery tool; it does not automatically find reviewers. |
+| StoryOrigin | https://storyoriginapp.com/ | ARC delivery, reader magnets, newsletter swaps and group promotions | Useful for building your own reader list; check free/paid limits. |
+| Prolific Works | https://claims.prolificworks.com/ | Ebook giveaways and reader list building | Check current plan and campaign options. |
+| BookRoar | https://bookroar.com/ | Reader/reviewer discovery | Check current activity and rules before use. |
+| BookTasters | https://booktasters.net/ | Reader feedback and book discovery | Check current service activity and fees. |
+| Read & Rate | https://readandrate.com/ | Reader review campaigns | Check current eligibility and policies. |
+| Review Copy Club | https://reviewcopyclub.com/ | Review-copy distribution | Verify current availability before relying on it. |
+| Indie View | https://indieview.com/ | Indie book reviewer directory | Contact reviewers individually; no review guarantee. |
+| Xpresso Book Tours | https://xpressobooktours.com/ | Blog tours and book promotion | Check genre fit and campaign costs. |
+| TLC Book Tours | https://tlcbooktours.com/ | Book blog tours and reviewer outreach | Curated/paid service; check current intake. |
+| Rockstar Book Tours | https://rockstarbooktours.com/ | Blog and social book tours | Genre fit and fees apply. |
+| The History Quill | https://thehistoryquill.com/ | Historical fiction review/promotion | Only relevant to historical titles. |
 
-## 3. Free-first communities and launch channels
+LibraryThing's official Early Reviewers page says the author/publisher offer is free and supports new or forthcoming books; it also sets format and eligibility conditions (https://www.librarything.com/ner/howitworksofferer). It explicitly does not accept AI-authored titles in this program, so check manuscript eligibility before applying.
 
-Use these for useful reader-facing posts, launch announcements, excerpts, behind-the-scenes stories and genuine discussion. Follow each community's rules; avoid repetitive link-only promotion.
+## 4. Book promotion newsletters and deal sites
 
-| Platform | Website | Best use |
-|---|---|---|
-| Reddit r/books | https://www.reddit.com/r/books/ | Participate in reader discussions; strict self-promotion limits. |
-| Reddit r/selfpublish | https://www.reddit.com/r/selfpublish/ | Self-publishing learning and peer feedback; check promo threads/rules. |
-| Reddit r/Kindle | https://www.reddit.com/r/kindle/ | Kindle-related reader discussions; follow promotion rules. |
-| Reddit r/suggestmeabook | https://www.reddit.com/r/suggestmeabook/ | Recommendation discussions; only suggest your own book when rules and context allow. |
-| Goodreads groups | https://www.goodreads.com/group | Reader communities and genre discussions; no spam. |
-| Facebook Groups | https://www.facebook.com/groups/ | Genre-specific reader and author communities; follow group rules. |
-| Instagram | https://www.instagram.com/ | Reels, quote cards, book excerpts, cover reveals and author updates. |
-| YouTube | https://www.youtube.com/ | Book explainers, short excerpts, author videos and Shorts. |
-| TikTok | https://www.tiktok.com/ | Short book-focused videos and reader discovery; availability varies by region. |
-| Pinterest | https://www.pinterest.com/ | Evergreen quote graphics, reading lists and book pins. |
-| X | https://x.com/ | Author updates and build-in-public posts. |
-| LinkedIn | https://www.linkedin.com/ | Professional lessons, nonfiction ideas and author journey. |
-| Threads | https://www.threads.net/ | Short author updates and conversation. |
-| Bluesky | https://bsky.app/ | Community conversations and author updates. |
-| Substack | https://substack.com/ | Build a reader newsletter and publish essays. |
-| Medium | https://medium.com/ | Publish useful excerpts/essays that link naturally to the book. |
-| Dev.to | https://dev.to/ | Only for relevant technical/productivity topics, not generic book ads. |
+These are mostly paid placements or selective editorial submissions. They can be useful for a discount campaign after the book has reviews and a clear retailer page. They are not automatically suitable for a full-price launch or a planner.
 
-## 4. Review and book metadata services
-
-| Platform | Website | Main use | Notes |
+| Platform | Website | Main audience/use | Notes |
 |---|---|---|---|
-| Google Books | https://books.google.com/ | Book discovery and metadata visibility | Metadata/discovery is not the same as Play Books distribution. |
-| Open Library | https://openlibrary.org/ | Library-style book records and discovery | Follow cataloguing/contribution rules; do not upload copyrighted files without rights. |
-| WorldCat | https://www.worldcat.org/ | Library catalogue discovery | Usually depends on library/distributor metadata feeds. |
-| ISBN India | https://isbn.gov.in/ | ISBN information and registration in India | Official ISBN agency portal; ISBN is not a marketing platform. |
+| BookBub Featured Deals / Ads | https://www.bookbub.com/partners | Large ebook deal audience and targeted ads | Featured Deals are selective and paid; free author profile is separate. |
+| Freebooksy | https://www.freebooksy.com/ | Readers looking for free ebooks | Free editorial consideration; only for free books; paid guaranteed placement optional. |
+| Bargain Booksy | https://www.bargainbooksy.com/for-authors/ | Discounted Kindle books | Editorial submission can be free but is selective; book price requirements apply. |
+| NewInBooks | https://www.newinbooks.com/ | New releases | Paid/curated campaign; check current packages. |
+| The Fussy Librarian | https://www.thefussylibrarian.com/ | Genre-targeted ebook promotions | Paid; check categories, price and review requirements. |
+| Ereader News Today | https://www.ereadernewstoday.com/ | Ebook deal readers | Paid/selective; check genre and price requirements. |
+| Robin Reads | https://robinreads.com/ | Ebook deal newsletter | Paid/selective; check eligibility. |
+| Book Cave | https://mybookcave.com/ | Ebook deals and reader discovery | Paid/selective; check content/price requirements. |
+| Written Word Media | https://www.writtenwordmedia.com/ | Multiple reader promotion brands | Includes Freebooksy, Bargain Booksy, NewInBooks and other services. |
+| BookRaid | https://bookraid.com/ | Ebook deal promotion | Check current genre and pricing criteria. |
+| Armadillo Ebooks | https://www.armadilloebooks.com/ | Ebook deal discovery | Check current submission and regional audience. |
+| Digital Book Today | https://digitalbooktoday.com/ | Ebook promotion and discovery | Check current activity, genres and pricing. |
+| Best Book Monkey | https://bestbookmonkey.com/ | Ebook deal promotion | Check current activity and terms. |
+| Book Tweeters | https://booktweeters.com/ | Social promotion for books | Check audience quality and current rates. |
+| LoveReading | https://www.lovereading.co.uk/ | UK book readers and recommendations | UK-focused; paid editorial/promotional options may apply. |
+| BookGoodies | https://www.bookgoodies.com/ | Book discovery and promotions | Check current activity and terms. |
+| eBookSoda | https://www.ebooksoda.com/ | Ebook deals | Check current activity and eligible retailers. |
+| ManyBooks | https://manybooks.net/ | Ebook discovery and free/discounted books | Check publisher/author submission options. |
+| BooksGoSocial | https://booksgosocial.com/ | Author promotion services | Evaluate packages carefully; no sales guarantee. |
 
-## 5. Supplied startup / software launch directory (secondary use only)
+Written Word Media's own help page explains which of its brands fit free books, discounted books and new releases (https://support.writtenwordmedia.com/article/2lot12q3xh-what-is-written-word-media). Freebooksy says free editorial submissions are considered but not guaranteed and are for free books (https://www.freebooksy.com/editorial-submissions/). Bargain Booksy's free editorial consideration is selective and its offer is for discounted Kindle books (https://www.bargainbooksy.com/for-authors/).
 
-These 50 entries were supplied for inclusion. They are mainly designed for SaaS, AI tools, developer products, startup projects or general maker communities. Do not assume they accept books. Use only when a book-related digital product, author tool, companion app, or genuinely relevant maker story fits their rules.
+## 5. Book communities, bloggers, podcasts and reader groups
 
-### Product launch boards and pre-launch sites
+The goal is to join the conversation and offer useful content, not paste the same sales link everywhere.
 
-| Platform | Website | Fit for a book |
+| Platform / community | Website | How to use it |
 |---|---|---|
-| Peerlist Launchpad | https://peerlist.io/launchpad | Low; tech-professional audience; consider only a relevant digital companion/product. |
-| Uneed | https://www.uneed.best | Low; product launches, not ordinary books. |
-| Fazier | https://fazier.com | Low; SaaS/AI/side projects. |
-| Microlaunch | https://microlaunch.net | Low; small SaaS and indie tools. |
-| TinyLaunch | https://www.tinylaunch.com | Low; maker/product launch. |
-| OpenHunts | https://openhunts.com | Low; MVPs and side projects. |
-| DevHunt | https://devhunt.org | Very low; developer tools only. |
-| BetaList | https://betalist.com | Low; pre-launch startups and waitlists. |
-| BetaPage | https://betapage.co | Low; beta products. |
-| Launching Next | https://www.launchingnext.com | Low; startup roundup. |
-| Tiny Startups | https://www.tinystartups.com | Low; bootstrapped startups. |
-| PitchWall | https://pitchwall.co | Low; SaaS and AI tools. |
+| Reddit r/selfpublish | https://www.reddit.com/r/selfpublish/ | Publishing advice, launch lessons and peer feedback; follow promo rules. |
+| Reddit r/books | https://www.reddit.com/r/books/ | Reader discussion; strict self-promotion limits. |
+| Reddit r/suggestmeabook | https://www.reddit.com/r/suggestmeabook/ | Participate in relevant recommendation discussions; do not force self-recommendations. |
+| Reddit r/ADHD | https://www.reddit.com/r/ADHD/ | Do not market a planner as treatment; follow community rules and disclose author relationship. |
+| Reddit r/ADHDers | https://www.reddit.com/r/ADHDers/ | Community listening and feedback only where rules permit. |
+| Reddit r/productivity | https://www.reddit.com/r/productivity/ | Share genuinely useful planning methods; disclose the planner connection. |
+| Reddit r/GetDisciplined | https://www.reddit.com/r/getdisciplined/ | Share practical habit/planning ideas; avoid link spam. |
+| Goodreads Groups | https://www.goodreads.com/group | Reader and genre communities; follow group-specific rules. |
+| LibraryThing Talk | https://www.librarything.com/talk | Book community discussions and discovery. |
+| Facebook Groups | https://www.facebook.com/groups/ | Find relevant reader, self-publishing, ADHD and planner groups; admin permission first. |
+| Instagram | https://www.instagram.com/ | Book reels, quotes, excerpts, author stories and planner demonstrations. |
+| TikTok / BookTok | https://www.tiktok.com/ | Short reader-facing book videos; regional availability varies. |
+| YouTube | https://www.youtube.com/ | Book explainers, author conversations, planner walkthroughs and Shorts. |
+| Pinterest | https://www.pinterest.com/ | Evergreen book, reading-list, habit and planner pins. |
+| LinkedIn | https://www.linkedin.com/ | Nonfiction insights, author journey, educator/professional audiences. |
+| Substack | https://substack.com/ | Build a direct reader newsletter and publish useful essays. |
+| Medium | https://medium.com/ | Publish standalone useful articles and link to the book naturally. |
+| Threads | https://www.threads.net/ | Short author updates and reader conversations. |
+| X | https://x.com/ | Author updates, excerpts and launch countdown. |
+| Bluesky | https://bsky.app/ | Join relevant author and reader communities. |
+| BookTok Creators | https://www.tiktok.com/tag/booktok | Find creators whose audience and book genre fit; disclose gifted copies/sponsorships. |
+| Bookstagram | https://www.instagram.com/explore/tags/bookstagram/ | Find book reviewers and readers; pitch only relevant creators. |
+| Podcast guesting | https://podmatch.com/ | Find podcasts and guest opportunities; check plan and fit. |
+| MatchMaker.fm | https://www.matchmaker.fm/ | Podcast guest and host matching; check current plan. |
+| Featured | https://featured.com/ | Contribute expert answers where the subject fits; avoid disguised advertising. |
+| HARO alternative / Qwoted | https://www.qwoted.com/ | Respond to journalist requests as an expert; check availability and terms. |
 
-### Maker communities and discussion forums
+## 6. Book catalogues, metadata and library discovery
 
-| Platform | Website | Fit for a book |
+| Platform | Website | Purpose |
 |---|---|---|
-| Show HN (Hacker News) | https://news.ycombinator.com/show | Low; technical projects and demos. |
-| Indie Hackers | https://www.indiehackers.com | Low; founder story or book-related business lessons may fit. |
-| r/SideProject | https://www.reddit.com/r/SideProject | Low; only if tied to a real side project. |
-| r/SaaS | https://www.reddit.com/r/SaaS | Very low; SaaS founders. |
-| r/startups | https://www.reddit.com/r/startups | Low; founder lessons, subject to rules. |
-| r/alphaandbetausers | https://www.reddit.com/r/alphaandbetausers | Very low; beta testing digital products. |
-| r/roastmystartup | https://www.reddit.com/r/roastmystartup | Very low; startup/landing-page critique. |
-| r/indiehackers | https://www.reddit.com/r/indiehackers | Low; maker story if relevant. |
-| r/microsaas | https://www.reddit.com/r/microsaas | Very low; micro-SaaS only. |
-| r/IMadeThis | https://www.reddit.com/r/IMadeThis | Low; a genuine creative project may fit, check rules. |
+| Google Books | https://books.google.com/ | Public book discovery and metadata; not the same as Google Play Books distribution. |
+| Open Library | https://openlibrary.org/ | Library-style catalogue records; contribute only accurate metadata and rights-cleared material. |
+| WorldCat | https://www.worldcat.org/ | Discoverability in library catalogues; often depends on library/distributor metadata. |
+| ISBN India | https://isbn.gov.in/ | Official ISBN information and registration in India; not a marketing directory. |
+| ISBN International | https://www.isbn-international.org/ | ISBN system information and national agency directory. |
+| Library Journal | https://www.libraryjournal.com/ | Professional library audience and review coverage. |
+| Booklist | https://www.booklistonline.com/ | Library/book professional review audience. |
+| Edelweiss+ | https://www.edelweiss.plus/ | Publisher catalogues and bookseller/library discovery; access may depend on publisher/distributor. |
+| NetGalley | https://www.netgalley.com/ | Digital review copies for trade readers and librarians. |
 
-### Social channels and video
+## 7. Specialized promotion for Clickwise titles
 
-| Platform | Website | Fit for a book |
-|---|---|---|
-| X (Twitter) | https://x.com | Good for author updates and excerpts. |
-| LinkedIn | https://www.linkedin.com | Good for nonfiction insights and professional audience. |
-| Threads | https://www.threads.net | Good for short author updates. |
-| Bluesky | https://bsky.app | Possible community channel. |
-| Instagram Reels | https://www.instagram.com | Good for short book videos and quotes. |
-| YouTube Shorts | https://www.youtube.com | Good for short book explainers and excerpts. |
+### Unshakable Confidence — self-help / personal growth
 
-### Marketplaces, blogs, directories and review sites
+Prioritize:
+1. BookBub Author Profile and Goodreads Author Program.
+2. Amazon Author Central and complete retailer book pages.
+3. LibraryThing Early Reviewers, if the book meets its eligibility rules.
+4. AllAuthor free profile.
+5. Relevant self-help, personal growth, confidence, psychology and nonfiction bloggers/podcasts.
+6. Substack, Medium, LinkedIn and YouTube essays/videos around practical confidence, learning, practice and experience.
+7. BookSirens / Booksprout / NetGalley only after checking nonfiction eligibility, costs and reader fit.
+8. Discount newsletters only if a real discounted ebook campaign is planned.
 
-| Platform | Website | Fit for a book |
-|---|---|---|
-| SideProjectors | https://www.sideprojectors.com | Very low; side-project marketplace, not book retail. |
-| Dev.to | https://dev.to | Low; relevant technical articles only. |
-| Hashnode | https://hashnode.com | Low; technical writing only. |
-| Medium | https://medium.com | Good for relevant essays/excerpts, not a book-listing marketplace. |
-| HackerNoon | https://hackernoon.com | Low; technology-focused editorial content. |
-| AlternativeTo | https://alternativeto.net | Very low; software alternatives directory. |
-| SaaSHub | https://www.saashub.com | Very low; software directory. |
-| Startup Stash | https://startupstash.com | Very low; startup tools directory. |
-| SaaSWorthy | https://www.saasworthy.com | Very low; SaaS directory. |
-| Startups.fm | https://www.startups.fm | Very low; startup listings. |
-| Startup Ranking | https://www.startup-ranking.com | Very low; startup listings. |
-| StartupLister | https://startuplister.com | Very low; startup submissions. |
-| GrowthList | https://growthlist.co | Very low; growth/marketing tools. |
-| Submit.co | https://submit.co | Resource for finding launch directories; not a book storefront. |
-| G2 | https://www.g2.com | Very low; software reviews. |
-| Capterra | https://www.capterra.com | Very low; business software directory. |
-| GetApp | https://www.getapp.com | Very low; business software directory. |
-| Software Advice | https://www.softwareadvice.com | Very low; software buyer reviews. |
-| TrustRadius | https://www.trustradius.com | Very low; B2B software reviews. |
-| SoftwareSuggest | https://www.softwaresuggest.com | Very low; software directory. |
-| FutureTools | https://www.futuretools.io | Very low; AI tools directory. |
-| AI Tools by Neil Patel | https://aitools.neilpatel.com | Very low; AI tools directory. |
+### ADHD Daily Planner — planner / organizational tool
 
-## 6. Our recommended free-first launch order
+Prioritize:
+1. Verify the exact live KDP listing, cover, interior, title, subtitle, categories and description before promotion.
+2. Build demonstration content showing actual planner pages and use cases; do not make medical or treatment claims.
+3. Reach planner, productivity, organization, executive-function and neurodiversity creators with transparent author disclosure.
+4. Share useful, non-promotional planning tips in communities only where self-promotion is allowed.
+5. Use Pinterest, Instagram Reels and YouTube demonstrations to show how the planner works.
+6. Consider Etsy only if a separate downloadable printable product is actually created and complies with Etsy policies; do not assume an Amazon print book can simply be listed there.
+7. Do not rely on fiction-oriented ARC/review newsletters; ask the platform whether nonfiction planners/workbooks are accepted.
 
-1. Confirm each book's sales page and metadata on the active retailer(s).
-2. Complete Amazon Author Central and Goodreads author/book details.
-3. Build one clean landing page per book on the Clickwise Publishing website.
-4. Prepare a reusable media kit: cover, short description, long description, author bio, sample excerpt, retailer links and 3–5 share graphics.
-5. Submit relevant books to free author/reader discovery channels first; check every submission's current rules.
-6. Publish helpful topic-led content on Instagram, YouTube, LinkedIn, Substack and Medium; link to the book naturally.
-7. Consider paid newsletters, ARC services or promotional campaigns only after checking audience fit, pricing and expected reach.
-8. Track each submission in a launch tracker: platform, URL, book, date submitted, status, fee, next action and result.
+### IEP Goal Tracker — education / special education resource
 
-## 7. Submission tracker template
+Prioritize:
+1. Verify the live listing and final edition.
+2. Build sample-page previews and a clear explanation of intended users.
+3. Research educator, special education, parent and school-resource communities.
+4. Consider relevant teacher-resource marketplaces only if the format and licence genuinely fit their rules.
+5. Avoid claims that the tracker guarantees educational outcomes or replaces professional judgment.
 
-| Platform | Book | Submitted on | Status | Fee | Next action / notes |
-|---|---|---|---|---|---|
-|  |  |  | Not started |  |  |
+### YUVA ASAN — youth / wellness / educational content
 
-## 8. Rules for our publishing workflow
+Prioritize:
+1. Use accurate age group, language, content and safety metadata.
+2. Reach relevant yoga, youth education, family and wellness communities where appropriate.
+3. Create short explanatory videos and sample content.
+4. Check that all health/wellness claims are evidence-based and appropriately qualified.
 
-- Free-first: do not buy a listing, review, vote, ranking or promotional package without reviewing the exact cost and terms.
-- Never pay for fake reviews, guaranteed positive reviews, votes or ratings.
-- Never spam communities or misrepresent a book as software to gain a launch slot.
-- Keep Google Play Books out of the active submission plan unless Hariom explicitly reopens that decision.
-- Recheck pricing, availability, eligibility, geographic access and submission rules on the official website before each campaign.
-- A listing or submission is not a guarantee of approval, sales, reviews or readership.
+### THE LONELINESS SOLUTION — in progress
 
----
-Last reviewed for repository organization: 11 December 2026. Platform details are a research starting point and must be rechecked before submission.
+Do not submit to reviewers, catalogues or launch boards as a finished book yet. Keep developing one topic at a time. When the manuscript is complete, its likely channels include Goodreads, BookBub, LibraryThing, self-help/nonfiction reviewers, podcasts, newsletters and reader communities focused on relationships, social connection, books and purposeful living.
+
+## 8. Startup launch sites from the earlier supplied list — secondary only
+
+These are not ordinary book launch platforms. Use only if Clickwise later launches a related digital companion, author tool, reading app, planner app or other genuine software product. Never misrepresent a book as SaaS to get listed.
+
+### Product launch boards
+- Peerlist Launchpad — https://peerlist.io/launchpad
+- Uneed — https://www.uneed.best
+- Fazier — https://fazier.com
+- Microlaunch — https://microlaunch.net
+- TinyLaunch — https://www.tinylaunch.com
+- OpenHunts — https://openhunts.com
+- DevHunt — https://devhunt.org
+- BetaList — https://betalist.com
+- BetaPage — https://betapage.co
+- Launching Next — https://www.launchingnext.com
+- Tiny Startups — https://www.tinystartups.com
+- PitchWall — https://pitchwall.co
+
+### Maker communities
+- Show HN — https://news.ycombinator.com/show
+- Indie Hackers — https://www.indiehackers.com
+- r/SideProject — https://www.reddit.com/r/SideProject
+- r/SaaS — https://www.reddit.com/r/SaaS
+- r/startups — https://www.reddit.com/r/startups
+- r/alphaandbetausers — https://www.reddit.com/r/alphaandbetausers
+- r/roastmystartup — https://www.reddit.com/r/roastmystartup
+- r/indiehackers — https://www.reddit.com/r/indiehackers
+- r/microsaas — https://www.reddit.com/r/microsaas
+- r/IMadeThis — https://www.reddit.com/r/IMadeThis
+
+### Social, blogs, directories and review sites
+- X — https://x.com
+- LinkedIn — https://www.linkedin.com
+- Threads — https://www.threads.net
+- Bluesky — https://bsky.app
+- Instagram — https://www.instagram.com
+- YouTube — https://www.youtube.com
+- SideProjectors — https://www.sideprojectors.com
+- Dev.to — https://dev.to
+- Hashnode — https://hashnode.com
+- Medium — https://medium.com
+- HackerNoon — https://hackernoon.com
+- AlternativeTo — https://alternativeto.net
+- SaaSHub — https://www.saashub.com
+- Startup Stash — https://startupstash.com
+- SaaSWorthy — https://www.saasworthy.com
+- Startups.fm — https://www.startups.fm
+- Startup Ranking — https://www.startup-ranking.com
+- StartupLister — https://startuplister.com
+- GrowthList — https://growthlist.co
+- Submit.co — https://submit.co
+- G2 — https://www.g2.com
+- Capterra — https://www.capterra.com
+- GetApp — https://www.getapp.com
+- Software Advice — https://www.softwareadvice.com
+- TrustRadius — https://www.trustradius.com
+- SoftwareSuggest — https://www.softwaresuggest.com
+- FutureTools — https://www.futuretools.io
+- AI Tools by Neil Patel — https://aitools.neilpatel.com
+
+## 9. Recommended worldwide launch sequence
+
+### Phase 1 — now, for already-published books
+1. Confirm each live retailer page and final book files.
+2. Claim Goodreads Author Program.
+3. Claim BookBub Author Profile.
+4. Complete Amazon Author Central.
+5. Create AllAuthor free profile.
+6. Ensure LibraryThing and Google Books metadata are accurate.
+7. Prepare one landing page per book on Clickwise Publishing's website.
+8. Submit eligible forthcoming/recent books to LibraryThing Early Reviewers, subject to its content and country rules.
+9. Build a real ARC list through readers and relevant reviewers; never buy positive reviews.
+10. Publish regular book-specific content on YouTube, Instagram, Pinterest, LinkedIn and Substack.
+
+### Phase 2 — targeted outreach
+11. Contact relevant nonfiction reviewers, bloggers, podcasts and newsletters.
+12. Test BookSirens, Booksprout or NetGalley only after confirming the title is accepted and calculating the total cost.
+13. Consider Freebooksy/Bargain Booksy and other deal newsletters only when price and eligibility fit.
+14. Track clicks, retailer page visits, sales and genuine reader feedback.
+
+### Phase 3 — when works in progress are complete
+15. Finish manuscript, editing, cover, interior, metadata and sales pages.
+16. Set a publication date and prepare an ARC window.
+17. Add the book to author profiles and eligible discovery programmes.
+18. Launch with a coordinated reader campaign; do not announce it as available before the retailer page is live.
+
+## 10. Submission tracker
+
+| Platform | Book | Country / audience | Submitted date | Status | Cost | Result / next action |
+|---|---|---|---|---|---|---|
+|  |  |  |  | Not started | Free / check |  |
+
+## 11. Quality, safety and budget rules
+
+- Free-first. No paid package without checking current price, audience, deliverables, refund terms and evidence of readership.
+- Do not pay for fake reviews, guaranteed positive reviews, ratings, votes or bestseller claims.
+- Never require a reviewer to leave a positive review. Disclose gifted copies and sponsorships.
+- Respect Amazon, Goodreads, Reddit, Facebook and each community's rules.
+- Do not make unsupported medical, psychological or educational outcome claims for ADHD planners, IEP resources or wellness titles.
+- Confirm the site is active, accepts the book's format/genre, and serves the target countries before applying.
+- A directory listing is not distribution; distribution is not promotion; promotion is not guaranteed sales.
+- Keep Google Play Books excluded from the active plan unless Hariom explicitly asks to reconsider it.
+- Recheck all prices, regional availability, eligibility and terms on official websites before every submission.
+
+**Research date:** 11 December 2026. This is a curated worldwide research directory, not a promise that every service is free, open to every country, or suitable for every title.
