@@ -1,7 +1,53 @@
 # Clickwise Publishing — Worldwide Book Launch & Marketing Directory
 
 **Publisher:** Clickwise Publishing — Hariom Chetiwar  
-**Working rule:** Free-first, worldwide reach, no paid packages without checking value and terms.
+**Working rule:** ₹0-only launch phase. Do not spend on promotion, listing, ARC/review campaigns, subscriptions or advertising until book revenue is actually coming in. Paid platforms are research-only / parked, not current recommendations.
+
+
+
+## ZERO-BUDGET RULE — ACTIVE PLAN (₹0 ONLY)
+
+Hariom's instruction: **For now, research and use only genuinely free options. Do not pay any platform.** Revisit paid services only after the books begin earning money.
+
+### Free-first shortlist — start here
+
+| Platform | Website | Free use to prioritize | Important limitation |
+|---|---|---|---|
+| Goodreads Author Program | https://www.goodreads.com/author/program | Claim author profile; connect eligible book records; participate in reader community | Free author program; avoid paid giveaway assumptions. |
+| BookBub Partners | https://www.bookbub.com/partners/free_tools | Free author profile and free author tools | Featured Deals and ads are paid; New Release Alerts are free only when eligible. |
+| Amazon Author Central | https://author.amazon.com/ | Create/update author page and link Amazon editions | Free; marketplace features vary. |
+| AllAuthor | https://allauthor.com/join-as-an-author/ | Basic free author profile (limited features/books) | Do not upgrade to Pro. |
+| LibraryThing | https://www.librarything.com/ | Free reader/community presence and accurate catalogue record | Early Reviewers may be free but has eligibility limits; does not accept AI-authored titles. |
+| StoryGraph | https://thestorygraph.com/ | Reader discovery/community participation | Use only free profile/community features; verify author claim tools. |
+| Hardcover | https://hardcover.app/ | Free reader community participation and book discovery | Do not buy upgrades. |
+| Google Books | https://books.google.com/ | Public catalogue/discovery record where available | Not Google Play Books; not a paid promo service. |
+| Open Library | https://openlibrary.org/ | Accurate catalogue contribution where eligible | Not a guaranteed marketing placement; follow record/rights rules. |
+| Reddit | https://www.reddit.com/ | Join relevant author, nonfiction and reader communities; share useful content where rules allow | No spam; each subreddit has its own promotion rules. |
+| Goodreads Groups | https://www.goodreads.com/group | Participate in relevant reader groups | Follow each group's self-promotion rules. |
+| Instagram | https://www.instagram.com/ | Organic posts, reels and reader conversations | Organic reach only; do not boost posts. |
+| TikTok | https://www.tiktok.com/ | Organic short-form book content where available | No paid boosts. |
+| YouTube | https://www.youtube.com/ | Organic videos, Shorts, book walkthroughs and author discussions | No paid ads. |
+| Pinterest | https://www.pinterest.com/ | Organic pins for book topics, excerpts and planner previews | No paid promotion. |
+| LinkedIn | https://www.linkedin.com/ | Organic nonfiction insights and professional audience building | No sponsored posts. |
+| Substack | https://substack.com/ | Free newsletter/publication tier to build direct readers | Keep paid subscription features off unless intentionally chosen later. |
+| Medium | https://medium.com/ | Publish useful free articles connected naturally to the book | Do not pay for distribution. |
+| Threads | https://www.threads.net/ | Organic reader conversations and launch updates | No paid promotion. |
+| Bluesky | https://bsky.app/ | Organic author/reader community participation | No paid promotion. |
+| X | https://x.com/ | Organic excerpts, updates and conversations | No paid promotion. |
+| Indie View | https://indieview.com/ | Browse/contact relevant indie reviewers individually | Reviewer availability is not guaranteed; do not pay for positive reviews. |
+
+### Free submissions — only when the exact title qualifies
+
+- **Freebooksy:** free editorial consideration is for free ebooks; placement is selective, not guaranteed. https://www.freebooksy.com/editorial-submissions/
+- **Bargain Booksy:** free editorial consideration may be available for qualifying discounted Kindle books; selective and price/category rules apply. https://www.bargainbooksy.com/for-authors/
+- **LibraryThing Early Reviewers:** author/publisher offer can be free, but the author supplies copies and must meet eligibility rules. It excludes AI-authored titles. https://www.librarything.com/ner/howitworksofferer
+- **BookBub New Release Alerts:** free only for eligible books/profiles and subject to follower/other requirements. https://support.bookbub.com/articles/what-are-new-release-alerts/
+
+### Parked — do not use while the budget is ₹0
+
+Any service that charges for campaigns, review copies, featured placement, ads, subscriptions, tours, professional reviews or guaranteed exposure is **not part of the active launch plan**. This includes (but is not limited to) BookBub Featured Deals/Ads, NetGalley paid campaigns, BookSirens paid campaigns, Hidden Gems, paid Booksprout tiers, Reedsy Discovery fees (if charged), Kirkus/Foreword paid reviews, paid blog tours, paid newsletter placements and paid social ads. Keep these names in the research directory only; do not submit or purchase until the user explicitly changes the budget rule.
+
+**No hidden spend:** before using any platform, check that the specific action (not just account creation) is free. A free profile does not make its ads, review campaigns, giveaways, upgrades or premium submissions free.
 
 ## 0. Which Clickwise books are ready?
 
@@ -75,7 +121,7 @@ These services make a title available for purchase or library distribution. They
 
 **Distribution caution:** Keep Google Play Books excluded from our active plan, unless Hariom explicitly asks to reconsider it.
 
-## 3. Advance reader copies (ARC), early reviews and book launch reviewers
+## 3. Advance reader copies (ARC), early reviews and book launch reviewers — research directory; use only explicitly free options
 
 ARC = advance reader copy. These services help put a legitimate early copy in front of readers who may choose to review it. They do not sell guaranteed positive reviews. Never require a positive review, and follow retailer review rules.
 
@@ -102,7 +148,7 @@ ARC = advance reader copy. These services help put a legitimate early copy in fr
 
 LibraryThing's official Early Reviewers page says the author/publisher offer is free and supports new or forthcoming books; it also sets format and eligibility conditions (https://www.librarything.com/ner/howitworksofferer). It explicitly does not accept AI-authored titles in this program, so check manuscript eligibility before applying.
 
-## 4. Book promotion newsletters and deal sites
+## 4. Book promotion newsletters and deal sites — research directory; paid placements are parked
 
 These are mostly paid placements or selective editorial submissions. They can be useful for a discount campaign after the book has reviews and a clear retailer page. They are not automatically suitable for a full-price launch or a planner.
 
@@ -283,7 +329,7 @@ These are not ordinary book launch platforms. Use only if Clickwise later launch
 - FutureTools — https://www.futuretools.io
 - AI Tools by Neil Patel — https://aitools.neilpatel.com
 
-## 9. Recommended worldwide launch sequence
+## 9. Recommended worldwide launch sequence — ₹0 only
 
 ### Phase 1 — now, for already-published books
 1. Confirm each live retailer page and final book files.
@@ -297,11 +343,11 @@ These are not ordinary book launch platforms. Use only if Clickwise later launch
 9. Build a real ARC list through readers and relevant reviewers; never buy positive reviews.
 10. Publish regular book-specific content on YouTube, Instagram, Pinterest, LinkedIn and Substack.
 
-### Phase 2 — targeted outreach
-11. Contact relevant nonfiction reviewers, bloggers, podcasts and newsletters.
-12. Test BookSirens, Booksprout or NetGalley only after confirming the title is accepted and calculating the total cost.
-13. Consider Freebooksy/Bargain Booksy and other deal newsletters only when price and eligibility fit.
-14. Track clicks, retailer page visits, sales and genuine reader feedback.
+### Phase 2 — free targeted outreach
+11. Contact relevant nonfiction reviewers, bloggers and podcasts personally; do not pay for coverage.
+12. Use only free submissions that are explicitly available for the specific title and country.
+13. Consider Freebooksy/Bargain Booksy only if the book's price and eligibility fit and the submission itself is free.
+14. Track clicks, retailer page visits, sales and genuine reader feedback. Do not buy ads or campaigns.
 
 ### Phase 3 — when works in progress are complete
 15. Finish manuscript, editing, cover, interior, metadata and sales pages.
@@ -317,7 +363,7 @@ These are not ordinary book launch platforms. Use only if Clickwise later launch
 
 ## 11. Quality, safety and budget rules
 
-- Free-first. No paid package without checking current price, audience, deliverables, refund terms and evidence of readership.
+- **₹0 rule:** no paid package, ads, paid listing, paid review, paid ARC campaign, subscription upgrade or promotional service until book revenue begins and the user approves a new budget.
 - Do not pay for fake reviews, guaranteed positive reviews, ratings, votes or bestseller claims.
 - Never require a reviewer to leave a positive review. Disclose gifted copies and sponsorships.
 - Respect Amazon, Goodreads, Reddit, Facebook and each community's rules.
